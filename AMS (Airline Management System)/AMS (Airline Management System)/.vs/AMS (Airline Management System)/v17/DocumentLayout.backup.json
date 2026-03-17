@@ -1,0 +1,536 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_ceo_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_ceo_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_ceo_manage_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_ceo_manage_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\financeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\financeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\ceoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\ceoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\ceoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\ceoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_schedule_flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_schedule_flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_schedule_flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_schedule_flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|c:\\users\\mrhas\\source\\repos\\ams (airline management system)\\ams (airline management system)\\uc_finance_view_revenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_finance_view_revenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_finance_view_revenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_finance_view_revenue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_finance_enter_cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_finance_enter_cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_finance_enter_cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_finance_enter_cost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_ceo_manage_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_ceo_manage_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_ceo_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_ceo_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_manageuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\financeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\financeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_manage_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_manage_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_manage_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_manage_staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_manager_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_manager_manage_aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\ams (airline management system)\\uc_admin_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6B1E8A4-306C-4419-820E-4E8CADBB6942}|AMS (Airline Management System)\\AMS (Airline Management System).csproj|solutionrelative:ams (airline management system)\\uc_admin_generate_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Form1.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Form1.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Form1.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:50:25.255Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Form1.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Form1.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Form1.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:53:08.835Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CEOform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\CEOform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\CEOform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\CEOform.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\CEOform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T04:36:46.286Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CEOform.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\CEOform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\CEOform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\CEOform.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\CEOform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:07:52.476Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Adminform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Adminform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Adminform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Adminform.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\Adminform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:10:44.662Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Adminform.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Adminform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Adminform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Adminform.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\Adminform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:16:28.869Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Managerform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Managerform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Managerform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Managerform.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\Managerform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:44:04.202Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Managerform.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Managerform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Managerform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Managerform.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\Managerform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T07:47:44.417Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Financeform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Financeform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Financeform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Financeform.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\Financeform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T05:08:10.231Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Financeform.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Financeform.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\Financeform.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\Financeform.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\Financeform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:40:22.703Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UC_Ceo_Manage_Admin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:42:13.454Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_Ceo_Manage_Admin.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Ceo_Manage_Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:56:30.325Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UC_Ceo_Generate_Report.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:42:45.752Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UC_Ceo_Generate_Report.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Ceo_Generate_Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:56:41.374Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UC_Admin_ManageUser.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_ManageUser.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_ManageUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:28:59.447Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UC_Admin_ManageUser.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_ManageUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:23:30.605Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UC_Admin_Manage_Aircraft.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T05:06:52.605Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UC_Admin_Manage_Aircraft.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_Manage_Aircraft.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAApwK8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:59:01.304Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UC_Admin_Generate_Report.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Generate_Report.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_Generate_Report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T05:08:40.432Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UC_Admin_Generate_Report.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Admin_Generate_Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T17:47:53.996Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UC_Manager_Schedule_Flight.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T05:10:20.413Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UC_Manager_Schedule_Flight.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Schedule_Flight.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAIwEIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:09:03.532Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UC_Manager_Manage_Aircraft.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T05:11:31.296Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UC_Manager_Manage_Aircraft.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Manage_Aircraft.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAWwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:53:39.408Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UC_Manager_Manage_Staff.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:29:28.704Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UC_Manager_Manage_Staff.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Manager_Manage_Staff.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAuwMwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:53:54.1Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UC_Finance_Enter_Cost.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:43:20.781Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UC_Finance_Enter_Cost.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Finance_Enter_Cost.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAApwIYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:54:02.214Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UC_Finance_View_Revenue.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_View_Revenue.cs [Design]",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Finance_View_Revenue.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:43:56.612Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UC_Finance_View_Revenue.cs",
+              "DocumentMoniker": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "RelativeDocumentMoniker": "AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "ToolTip": "C:\\Users\\mrhas\\source\\repos\\AMS (Airline Management System)\\AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "RelativeToolTip": "AMS (Airline Management System)\\UC_Finance_View_Revenue.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwGMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T11:54:12.438Z",
+              "IsPinned": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

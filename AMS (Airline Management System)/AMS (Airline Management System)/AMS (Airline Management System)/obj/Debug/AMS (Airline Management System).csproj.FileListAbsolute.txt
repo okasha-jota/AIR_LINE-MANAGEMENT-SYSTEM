@@ -1,0 +1,25 @@
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\bin\Debug\AMS (Airline Management System).exe.config
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\bin\Debug\AMS (Airline Management System).exe
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\bin\Debug\AMS (Airline Management System).pdb
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS (Airline Management System).csproj.AssemblyReference.cache
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.Adminform.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.CEOform.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.Financeform.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.LoginForm.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.Managerform.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.Properties.Resources.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Admin_Generate_Report.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Admin_ManageUser.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Admin_Manage_Aircraft.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Manager_Manage_Aircraft.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Manager_Schedule_Flight.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Manager_Schedule_Flights.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS (Airline Management System).csproj.GenerateResource.cache
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS (Airline Management System).csproj.CoreCompileInputs.cache
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS (Airline Management System).exe
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS (Airline Management System).pdb
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Manager_Manage_Staff.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Ceo_Generate_Report.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Ceo_Manage_Admin.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Finance_Enter_Cost.resources
+C:\Users\mrhas\source\repos\AMS (Airline Management System)\AMS (Airline Management System)\obj\Debug\AMS__Airline_Management_System_.UC_Finance_View_Revenue.resources

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B6B1E8A4-306C-4419-820E-4E8CADBB6942}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>AMS__Airline_Management_System_</RootNamespace>
+    <AssemblyName>AMS %28Airline Management System%29</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>D:\WebSite\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Adminform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Adminform.Designer.cs">
+      <DependentUpon>Adminform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CEOform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CEOform.Designer.cs">
+      <DependentUpon>CEOform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Financeform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Financeform.Designer.cs">
+      <DependentUpon>Financeform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Managerform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Managerform.Designer.cs">
+      <DependentUpon>Managerform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UC_Admin_Generate_Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Admin_Generate_Report.Designer.cs">
+      <DependentUpon>UC_Admin_Generate_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Admin_ManageUser.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Admin_ManageUser.Designer.cs">
+      <DependentUpon>UC_Admin_ManageUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Admin_Manage_Aircraft.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Admin_Manage_Aircraft.Designer.cs">
+      <DependentUpon>UC_Admin_Manage_Aircraft.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Ceo_Generate_Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Ceo_Generate_Report.Designer.cs">
+      <DependentUpon>UC_Ceo_Generate_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Ceo_Manage_Admin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Ceo_Manage_Admin.Designer.cs">
+      <DependentUpon>UC_Ceo_Manage_Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Finance_Enter_Cost.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Finance_Enter_Cost.Designer.cs">
+      <DependentUpon>UC_Finance_Enter_Cost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Finance_View_Revenue.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Finance_View_Revenue.Designer.cs">
+      <DependentUpon>UC_Finance_View_Revenue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Manager_Manage_Aircraft.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Manager_Manage_Aircraft.Designer.cs">
+      <DependentUpon>UC_Manager_Manage_Aircraft.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Manager_Manage_Staff.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Manager_Manage_Staff.Designer.cs">
+      <DependentUpon>UC_Manager_Manage_Staff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Manager_Schedule_Flight.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Manager_Schedule_Flight.Designer.cs">
+      <DependentUpon>UC_Manager_Schedule_Flight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_Manager_Schedule_Flights.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_Manager_Schedule_Flights.Designer.cs">
+      <DependentUpon>UC_Manager_Schedule_Flights.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Adminform.resx">
+      <DependentUpon>Adminform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CEOform.resx">
+      <DependentUpon>CEOform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Financeform.resx">
+      <DependentUpon>Financeform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Managerform.resx">
+      <DependentUpon>Managerform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UC_Admin_Generate_Report.resx">
+      <DependentUpon>UC_Admin_Generate_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Admin_ManageUser.resx">
+      <DependentUpon>UC_Admin_ManageUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Admin_Manage_Aircraft.resx">
+      <DependentUpon>UC_Admin_Manage_Aircraft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Ceo_Generate_Report.resx">
+      <DependentUpon>UC_Ceo_Generate_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Ceo_Manage_Admin.resx">
+      <DependentUpon>UC_Ceo_Manage_Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Finance_Enter_Cost.resx">
+      <DependentUpon>UC_Finance_Enter_Cost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Finance_View_Revenue.resx">
+      <DependentUpon>UC_Finance_View_Revenue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Manager_Manage_Aircraft.resx">
+      <DependentUpon>UC_Manager_Manage_Aircraft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Manager_Manage_Staff.resx">
+      <DependentUpon>UC_Manager_Manage_Staff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Manager_Schedule_Flight.resx">
+      <DependentUpon>UC_Manager_Schedule_Flight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_Manager_Schedule_Flights.resx">
+      <DependentUpon>UC_Manager_Schedule_Flights.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wallpaperflare.com_wallpaper %287%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ben-sweet-2LowviVHZ-E-unsplash.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\anime walpepar.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 20.24.54_3a861909.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 17.14.37_b8665c3e.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 17.22.07_ba23ed435.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 17.31.01_4c1cc6cd.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 17.31.01_4c1cc6cde.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-06 at 17.16.20_19082deb.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-25 at 2.48.42 PM.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2025-12-25 at 4.45.05 PM.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
